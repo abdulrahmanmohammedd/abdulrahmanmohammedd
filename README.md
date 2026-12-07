@@ -7,7 +7,6 @@
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-mohamed-43392b367)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdulrahmanmohammedd)
-  ![Profile Views](https://komarev.com/ghpvc/?username=abdulrahmanmohammedd&color=5669FF&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
