@@ -1,11 +1,13 @@
 <div align="center">
 
-# Hi there, I'm Abdelrahman Mohamed 👋
+  <!-- Animated Typing Header -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=5669FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Abdelrahman+Mohamed+%F0%9F%91%8B;Flutter+%26+Mobile+App+Developer;Clean+Architecture+%26+Firebase+Enthusiast;Computer+Science+Student" alt="Typing SVG" />
 
-### Mobile Application Developer (Flutter & Dart) | Computer Science Student
+  <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-mohamed-43392b367)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdulrahmanmohammedd)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-mohamed-43392b367)
+  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdulrahmanmohammedd)
+  ![Profile Views](https://komarev.com/ghpvc/?username=abdulrahmanmohammedd&color=5669FF&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
@@ -13,49 +15,51 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Building cross-platform mobile applications using **Flutter & Dart** with a strong focus on **Clean Architecture**, modular code, and responsive UI/UX.
+- 🔭 Building cross-platform mobile applications using **Flutter & Dart** with a strong focus on **Clean Architecture**, modular directory structures, and responsive UI/UX.
 - 🌱 Exploring advanced state management, real-time cloud architectures, and scalable mobile systems.
 - 💡 Experienced in full-stack mobile development with **Firebase**, **REST APIs**, and **SQLite**, alongside academic background in **C# (.NET / Windows Forms)**, **C++**, and **Web Development**.
-- 🤝 Open to freelance opportunities, internships, and collaborative projects.
+- 🤝 Open to freelance opportunities, internships, and collaborative software projects.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-**Mobile Development:**
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+**Mobile Development**
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+</p>
 
-**Backend, Databases & Cloud:**
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+**Backend, Databases & Cloud**
+<p>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+</p>
 
-**Languages & Frameworks:**
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+**Languages & Frameworks**
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+</p>
 
-**Tools & Design:**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+**Tools & Design**
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
 
 ---
 
-### 📱 Featured Projects
-
-- **[Evently](https://github.com/abdulrahmanmohammedd/Evently)** — A bilingual (Arabic/English), real-time event management mobile app built with Flutter, Provider, Firebase Auth, and Cloud Firestore.
-- **Mafqood (مفقود آب)** — A bilingual lost-and-found mobile application featuring dark-mode UI, authentication, item reporting, and advanced search filters.
-- **Islami App** — A comprehensive Islamic mobile companion featuring Quran reader with last-read tracking, Hadith view, interactive Sebha, Radio, and Prayer Times.
-
----
-
-### 📊 GitHub Activity
+### 📊 GitHub Activity & Contributions
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=abdulrahmanmohammedd&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulrahmanmohammedd&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </div>
